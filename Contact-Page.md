@@ -1,1 +1,1 @@
-Page with contact information
+The contact page for Charice's Creations website was supposed to obviously feature the contact information of the producer. In the final stages, it was planned for there to be an option for customers to send and leave messages. However, the page never got farther than a basic layout. 
