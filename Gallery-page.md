@@ -1,1 +1,1 @@
-Information on the gallery page
+This gallery page would have been solely a photo gallery. The pictures would link to other pages where visitors could learn more, however, not only did this idea get to final stages, there were not enough photos to create a gallery at this time. 
