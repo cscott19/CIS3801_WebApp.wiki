@@ -1,1 +1,1 @@
-Information on the FAQ page
+The Frequently asked questions page was going to be in connection to the contact page in a way. Customers would be able to send messages and comments on the contact page and then the website administrator would have the ability to review them and post the question and responses to the frequent ones on the FAQ page. This page also did not get past the final stages of development. 
