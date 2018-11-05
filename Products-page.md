@@ -1,1 +1,1 @@
-Information on the Products page
+The products page was the second page to be developed. It communicated with a MySql database and was capable of displaying information on products in real time. Further plans for this page were to make it where visitors could search for specific items. Visitors were never intended to have the ability to purchase items on this site, they were just to have the ability to review products.
